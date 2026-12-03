@@ -2,7 +2,7 @@
 
 This repository documents Phase 2 of my cybersecurity home lab: deploying an on-premises Active Directory Domain Services (AD DS) environment and integrating a Windows 11 Enterprise endpoint inside an isolated virtual network. The goal is to establish realistic enterprise identity, DNS, and authentication telemetry for downstream SOC L1 detection engineering.
 
-> **Previous Phase:** [Phase 1 — OPNsense Perimeter Firewall & Segmented Lab Network](https://github.com)
+> **Previous Phase:** [Phase 1 — OPNsense Perimeter Firewall & Segmented Lab Network]((https://github.com/nivedpv13/homelab-architecture-opnsense))
 
 ---
 
